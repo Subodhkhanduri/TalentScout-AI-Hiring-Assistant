@@ -1,0 +1,50 @@
+{
+  "python": [
+    "Explain the difference between a list and a tuple in Python and when to use each.",
+    "How does Python's garbage collection work? Describe reference counting and cyclic garbage.",
+    "Write a function to flatten a nested list. What is the time complexity?",
+    "What are Python decorators and give an example use-case."
+  ],
+  "pytorch": [
+    "Explain the training loop for a PyTorch model and where you would place .eval() and .train().",
+    "How do you prevent and debug exploding/vanishing gradients?",
+    "Describe how to implement transfer learning in PyTorch.",
+    "How do you save and load model checkpoints reliably?"
+  ],
+  "ml": [
+    "Explain bias-variance tradeoff and how you would mitigate each.",
+    "Describe cross-validation and when to use nested cross-validation.",
+    "How do you handle imbalanced datasets in supervised learning?",
+    "Design a small end-to-end ML pipeline for a classification problem (data -> deploy)."
+  ],
+  "transformers": [
+    "Explain attention and how transformers use it for sequence modeling.",
+    "What are positional encodings and why are they needed?",
+    "Contrast the transformer encoder and decoder architectures.",
+    "How would you fine-tune a pre-trained transformer for a downstream task?"
+  ],
+  "django": [
+    "Explain Django's MVT architecture and how it differs from MVC.",
+    "How do Django migrations work? How to handle large schema migrations in production?",
+    "Describe how to optimize query performance in Django (select_related, prefetch_related).",
+    "How would you implement file uploads and serve media files in Django?"
+  ],
+  "sql": [
+    "Explain the difference between INNER JOIN and LEFT JOIN with examples.",
+    "How do you create an index and when is it beneficial? What are the downsides?",
+    "Write a query to find duplicate rows in a table and how you'd remove them safely.",
+    "Explain transactions and isolation levels. Provide an example of a race condition and solution."
+  ],
+  "react": [
+    "Explain the purpose of keys in React lists and what can go wrong if omitted.",
+    "Describe the difference between controlled and uncontrolled components.",
+    "How does React's reconciliation algorithm (virtual DOM diffing) work?",
+    "How would you structure state management in a medium-sized React app?"
+  ],
+  "docker": [
+    "What is the difference between a Docker image and a container?",
+    "How do you reduce image size? Provide practical steps.",
+    "Explain how Docker networking works and how to link multiple containers.",
+    "Describe how to persist data from a container using volumes."
+  ]
+}
